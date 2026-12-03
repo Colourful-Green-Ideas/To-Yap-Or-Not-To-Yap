@@ -5,6 +5,9 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 
 NAT_TO_BITS = -1.0 / math.log(2.0)
 
+# mgpt gets much worse after about 512 tokens, so it only ever sees this many at once
+WINDOW = {"ai-forever/mGPT": 512}
+
 
 class NeuralSurprisalScorer:
     def __init__(self, model_name: str, device: str = "mps", dtype=torch.float16):
@@ -55,6 +58,11 @@ class NeuralSurprisalScorer:
         cont_ids = self.tokenizer(" " + cont.lstrip(), add_special_tokens=False)[
             "input_ids"
         ]
+        window = WINDOW.get(self.model_name)
+        if window is not None:
+            bits = self.score_in_windows(prompt_ids, cont_ids, window)
+            return self.tokenizer.convert_ids_to_tokens(cont_ids), bits
+
         cont_ids = cont_ids[: max_length - len(prompt_ids)]
 
         if not cont_ids:
@@ -76,6 +84,24 @@ class NeuralSurprisalScorer:
         token_bits = [lp * NAT_TO_BITS for lp in token_nats]
         tokens = self.tokenizer.convert_ids_to_tokens(cont_ids)
         return tokens, token_bits
+
+    @torch.no_grad()
+    def score_in_windows(self, prompt_ids, cont_ids, window):
+        # scores the continuation half a window at a time. each piece is fed together with
+        # the tokens just before it, so every token sees at least half a window of context
+        # and the model never sees more than `window` tokens.
+        ids = prompt_ids + cont_ids
+        step = window // 2
+        bits = []
+        for start in range(len(prompt_ids), len(ids), step):
+            end = min(start + step, len(ids))
+            first = max(0, end - window)
+            logits = self.model(torch.tensor([ids[first:end]], device=self.device)).logits[0]
+            log_probs = F.log_softmax(logits[start - first - 1 : end - first - 1].float(), dim=-1)
+            target = torch.tensor(ids[start:end], device=self.device)
+            nats = log_probs.gather(-1, target.unsqueeze(-1)).squeeze(-1).cpu().tolist()
+            bits += [n * NAT_TO_BITS for n in nats]
+        return bits
 
 
 if __name__ == "__main__":
