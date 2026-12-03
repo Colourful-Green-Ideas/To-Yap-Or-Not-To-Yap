@@ -7,14 +7,14 @@ NAT_TO_BITS = -1.0 / math.log(2.0)
 
 
 class NeuralSurprisalScorer:
-    def __init__(self, model_name: str, device: str = "mps"):
+    def __init__(self, model_name: str, device: str = "mps", dtype=torch.float16):
         self.model_name = model_name
         self.device = device
-        print(f"Loading tokenizer & model: {model_name} on {device}...")
+        print(f"Loading tokenizer & model: {model_name} on {device} ({dtype})...")
         self.tokenizer = AutoTokenizer.from_pretrained(model_name, use_fast=True)
         self.model = AutoModelForCausalLM.from_pretrained(
             model_name,
-            dtype=torch.float16,
+            dtype=dtype,
             device_map=device,
         )
         self.model.eval()
