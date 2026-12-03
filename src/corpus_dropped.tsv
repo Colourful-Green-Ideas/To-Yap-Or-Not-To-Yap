@@ -1,0 +1,551 @@
+doc_id	reason
+en_news_0006	too_short_after_cleaning
+en_news_0013	embedded_tweets
+en_news_0015	too_short_after_cleaning
+en_news_0019	too_short_after_cleaning
+en_news_0031	too_short_after_cleaning
+en_news_0046	too_short_after_cleaning
+en_news_0060	too_short_after_cleaning
+en_news_0065	too_short_after_cleaning
+en_news_0081	related_links
+en_news_0091	too_short_after_cleaning
+en_news_0094	too_short_after_cleaning
+en_news_0098	embedded_tweets
+en_news_0100	too_short_after_cleaning
+en_news_0101	too_short_after_cleaning
+en_news_0104	too_short_after_cleaning
+en_news_0109	too_short_after_cleaning
+en_news_0112	embedded_tweets
+en_news_0113	too_short_after_cleaning
+en_news_0115	embedded_tweets
+en_news_0118	embedded_tweets
+en_news_0124	too_short_after_cleaning
+en_news_0131	too_short_after_cleaning
+en_news_0145	too_short_after_cleaning
+en_news_0153	embedded_tweets
+en_news_0161	too_short_after_cleaning
+en_news_0170	too_short_after_cleaning
+en_news_0205	many_urls
+en_news_0210	too_short_after_cleaning
+en_news_0217	embedded_tweets
+en_news_0219	too_short_after_cleaning
+en_news_0230	too_short_after_cleaning
+en_news_0241	too_short_after_cleaning
+en_news_0250	embedded_tweets
+en_news_0253	embedded_tweets+many_urls
+en_news_0261	too_short_after_cleaning
+en_news_0266	too_short_after_cleaning
+en_news_0268	too_short_after_cleaning
+en_news_0275	too_short_after_cleaning
+en_news_0276	too_short_after_cleaning
+en_news_0280	too_short_after_cleaning
+en_news_0287	too_short_after_cleaning
+en_news_0288	embedded_tweets
+en_news_0298	too_short_after_cleaning
+en_news_0301	many_urls
+en_news_0321	few_real_words
+en_news_0323	embedded_tweets
+en_news_0325	embedded_tweets
+en_news_0332	too_short_after_cleaning
+en_news_0339	few_real_words
+en_news_0341	too_short_after_cleaning
+en_news_0344	related_links
+en_news_0347	too_short_after_cleaning
+en_news_0355	too_short_after_cleaning
+en_news_0356	too_short_after_cleaning
+en_news_0363	too_short_after_cleaning
+en_news_0372	too_short_after_cleaning
+en_news_0374	too_short_after_cleaning
+en_news_0379	too_short_after_cleaning
+en_news_0381	embedded_tweets
+en_news_0388	embedded_tweets
+en_news_0389	too_short_after_cleaning
+en_news_0390	too_short_after_cleaning
+en_news_0394	embedded_tweets+many_urls
+en_news_0404	embedded_tweets
+en_news_0408	too_short_after_cleaning
+en_news_0415	too_short_after_cleaning
+en_news_0418	too_short_after_cleaning
+en_news_0421	embedded_tweets
+en_news_0438	too_short_after_cleaning
+en_news_0442	too_short_after_cleaning
+en_news_0447	too_short_after_cleaning
+en_news_0451	too_short_after_cleaning
+en_news_0454	too_short_after_cleaning
+en_news_0457	too_short_after_cleaning
+en_news_0467	too_short_after_cleaning
+en_news_0473	embedded_tweets
+en_news_0479	too_short_after_cleaning
+en_news_0480	too_short_after_cleaning
+en_news_0481	too_short_after_cleaning
+en_news_0487	embedded_tweets+related_links
+en_news_0505	related_links
+en_news_0506	too_short_after_cleaning
+en_news_0512	many_urls
+en_news_0513	too_short_after_cleaning
+en_news_0515	too_short_after_cleaning
+en_news_0518	embedded_tweets
+en_news_0530	many_urls
+en_news_0531	too_short_after_cleaning
+en_news_0549	too_short_after_cleaning
+en_news_0564	too_short_after_cleaning
+en_news_0583	too_short_after_cleaning
+en_news_0598	too_short_after_cleaning
+en_news_0599	too_short_after_cleaning
+en_news_0602	embedded_tweets
+en_news_0603	too_short_after_cleaning
+en_news_0606	embedded_tweets
+en_news_0624	embedded_tweets
+en_news_0640	too_short_after_cleaning
+en_news_0658	too_short_after_cleaning
+en_news_0661	too_short_after_cleaning
+en_news_0670	too_short_after_cleaning
+en_news_0672	too_short_after_cleaning
+en_news_0690	too_short_after_cleaning
+en_news_0694	too_short_after_cleaning
+en_news_0703	too_short_after_cleaning
+en_news_0707	too_short_after_cleaning
+en_news_0708	too_short_after_cleaning
+en_news_0718	embedded_tweets
+en_news_0720	many_urls
+en_news_0722	too_short_after_cleaning
+en_news_0730	related_links
+en_news_0733	too_short_after_cleaning
+en_news_0766	embedded_tweets
+en_news_0767	related_links
+en_news_0772	embedded_tweets
+en_news_0776	too_short_after_cleaning
+en_news_0781	too_short_after_cleaning
+en_news_0788	too_short_after_cleaning
+en_news_0796	too_short_after_cleaning
+en_news_0807	too_short_after_cleaning
+en_news_0818	too_short_after_cleaning
+en_news_0819	few_real_words
+en_news_0825	too_short_after_cleaning
+en_news_0826	embedded_tweets
+en_news_0827	too_short_after_cleaning
+en_news_0840	wiki_markup
+en_news_0842	too_short_after_cleaning
+en_news_0844	related_links
+en_news_0860	embedded_tweets
+en_news_0861	too_short_after_cleaning
+en_news_0865	embedded_tweets
+en_news_0867	related_links
+en_news_0869	too_short_after_cleaning
+en_news_0892	too_short_after_cleaning
+en_news_0897	many_urls
+en_news_0903	too_short_after_cleaning
+en_news_0904	few_real_words
+en_news_0915	related_links
+en_news_0916	too_short_after_cleaning
+en_news_0917	too_short_after_cleaning
+en_news_0919	too_short_after_cleaning
+en_news_0929	too_short_after_cleaning
+en_news_0934	too_short_after_cleaning
+en_news_0936	too_short_after_cleaning
+en_news_0940	too_short_after_cleaning
+en_news_0951	related_links
+en_news_0961	too_short_after_cleaning
+en_news_0962	too_short_after_cleaning
+en_news_0968	too_short_after_cleaning
+en_news_0976	too_short_after_cleaning
+en_news_0978	too_short_after_cleaning
+en_news_0980	too_short_after_cleaning
+en_news_0989	too_short_after_cleaning
+en_encyclopedia_0010	too_short_after_cleaning
+en_encyclopedia_0028	too_short_after_cleaning
+en_encyclopedia_0032	wiki_markup+few_real_words
+en_encyclopedia_0049	too_short_after_cleaning
+en_encyclopedia_0064	too_short_after_cleaning
+en_encyclopedia_0072	too_short_after_cleaning
+en_encyclopedia_0115	wiki_markup+few_real_words
+en_encyclopedia_0118	too_short_after_cleaning
+en_encyclopedia_0145	few_real_words
+en_encyclopedia_0168	too_short_after_cleaning
+en_encyclopedia_0182	too_short_after_cleaning
+en_encyclopedia_0183	few_real_words
+en_encyclopedia_0186	too_short_after_cleaning
+en_encyclopedia_0202	too_short_after_cleaning
+en_encyclopedia_0210	too_short_after_cleaning
+en_encyclopedia_0221	wiki_markup+few_real_words
+en_encyclopedia_0266	too_short_after_cleaning
+en_encyclopedia_0305	too_short_after_cleaning
+en_encyclopedia_0306	too_short_after_cleaning
+en_encyclopedia_0334	too_short_after_cleaning
+en_encyclopedia_0348	too_short_after_cleaning
+en_encyclopedia_0354	too_short_after_cleaning
+en_encyclopedia_0359	wiki_markup
+en_encyclopedia_0363	too_short_after_cleaning
+en_encyclopedia_0412	too_short_after_cleaning
+en_encyclopedia_0458	few_real_words
+en_encyclopedia_0482	too_short_after_cleaning
+en_encyclopedia_0493	too_short_after_cleaning
+en_encyclopedia_0498	few_real_words
+en_encyclopedia_0504	too_short_after_cleaning
+en_encyclopedia_0537	few_real_words
+en_encyclopedia_0553	too_short_after_cleaning
+en_encyclopedia_0556	too_short_after_cleaning
+en_encyclopedia_0565	too_short_after_cleaning
+en_encyclopedia_0573	too_short_after_cleaning
+en_encyclopedia_0588	too_short_after_cleaning
+en_encyclopedia_0591	few_real_words
+en_encyclopedia_0593	too_short_after_cleaning
+en_encyclopedia_0606	too_short_after_cleaning
+en_encyclopedia_0607	few_real_words
+en_encyclopedia_0631	wiki_markup+few_real_words
+en_encyclopedia_0656	too_short_after_cleaning
+en_encyclopedia_0663	few_real_words
+en_encyclopedia_0699	few_real_words
+en_encyclopedia_0707	few_real_words
+en_encyclopedia_0715	wiki_markup
+en_encyclopedia_0720	too_short_after_cleaning
+en_encyclopedia_0725	too_short_after_cleaning
+en_encyclopedia_0764	wiki_markup+few_real_words
+en_encyclopedia_0766	few_real_words
+en_encyclopedia_0768	too_short_after_cleaning
+en_encyclopedia_0777	wiki_markup+few_real_words
+en_encyclopedia_0778	wiki_markup+few_real_words
+en_encyclopedia_0783	too_short_after_cleaning
+en_encyclopedia_0834	few_real_words
+en_encyclopedia_0848	too_short_after_cleaning
+en_encyclopedia_0849	few_real_words
+en_encyclopedia_0911	too_short_after_cleaning
+en_encyclopedia_0963	too_short_after_cleaning
+en_encyclopedia_0972	few_real_words
+en_encyclopedia_0979	too_short_after_cleaning
+en_encyclopedia_0992	too_short_after_cleaning
+en_fiction_0015	table_of_contents
+en_fiction_0138	too_short_after_cleaning
+en_fiction_0178	too_short_after_cleaning
+en_fiction_0189	too_short_after_cleaning
+en_fiction_0228	too_short_after_cleaning
+en_fiction_0246	too_short_after_cleaning
+en_fiction_0257	too_short_after_cleaning
+en_fiction_0421	too_short_after_cleaning
+en_fiction_0437	too_short_after_cleaning
+en_fiction_0457	too_short_after_cleaning
+en_fiction_0539	too_short_after_cleaning
+en_fiction_0593	too_short_after_cleaning
+en_fiction_0671	too_short_after_cleaning
+en_fiction_0676	too_short_after_cleaning
+en_fiction_0716	too_short_after_cleaning
+en_fiction_0752	too_short_after_cleaning
+en_fiction_0819	too_short_after_cleaning
+en_fiction_0834	too_short_after_cleaning
+en_fiction_0849	too_short_after_cleaning
+en_fiction_0890	too_short_after_cleaning
+en_fiction_0917	too_short_after_cleaning
+en_fiction_0946	too_short_after_cleaning
+hi_news_0009	too_short_after_cleaning
+hi_news_0033	too_short_after_cleaning
+hi_news_0047	too_short_after_cleaning
+hi_news_0211	prompt_too_long
+hi_news_0240	prompt_too_long
+hi_news_0289	too_short_after_cleaning
+hi_news_0327	too_short_after_cleaning
+hi_news_0369	prompt_too_long
+hi_news_0381	prompt_too_long
+hi_news_0525	too_short_after_cleaning
+hi_news_0671	too_short_after_cleaning
+hi_news_0676	too_short_after_cleaning
+hi_news_0698	too_short_after_cleaning
+hi_news_0725	too_short_after_cleaning
+hi_news_0867	prompt_too_long
+hi_news_0885	too_short_after_cleaning
+hi_news_0894	prompt_too_long
+hi_news_0913	too_short_after_cleaning
+hi_news_0996	too_short_after_cleaning
+hi_encyclopedia_0005	wrong_script
+hi_encyclopedia_0014	too_short_after_cleaning
+hi_encyclopedia_0020	too_short_after_cleaning
+hi_encyclopedia_0029	too_short_after_cleaning
+hi_encyclopedia_0092	prompt_too_long
+hi_encyclopedia_0095	few_real_words+wrong_script
+hi_encyclopedia_0130	wrong_script
+hi_encyclopedia_0143	too_short_after_cleaning
+hi_encyclopedia_0172	too_short_after_cleaning
+hi_encyclopedia_0181	too_short_after_cleaning
+hi_encyclopedia_0224	too_short_after_cleaning
+hi_encyclopedia_0238	too_short_after_cleaning
+hi_encyclopedia_0288	wrong_script
+hi_encyclopedia_0294	too_short_after_cleaning
+hi_encyclopedia_0308	too_short_after_cleaning
+hi_encyclopedia_0323	too_short_after_cleaning
+hi_encyclopedia_0346	too_short_after_cleaning
+hi_encyclopedia_0376	too_short_after_cleaning
+hi_encyclopedia_0385	wiki_markup+few_real_words
+hi_encyclopedia_0395	too_short_after_cleaning
+hi_encyclopedia_0420	too_short_after_cleaning
+hi_encyclopedia_0468	wrong_script
+hi_encyclopedia_0517	too_short_after_cleaning
+hi_encyclopedia_0520	too_short_after_cleaning
+hi_encyclopedia_0522	too_short_after_cleaning
+hi_encyclopedia_0523	too_short_after_cleaning
+hi_encyclopedia_0540	too_short_after_cleaning
+hi_encyclopedia_0545	too_short_after_cleaning
+hi_encyclopedia_0592	too_short_after_cleaning
+hi_encyclopedia_0608	too_short_after_cleaning
+hi_encyclopedia_0627	wrong_script
+hi_encyclopedia_0658	too_short_after_cleaning
+hi_encyclopedia_0675	too_short_after_cleaning
+hi_encyclopedia_0699	too_short_after_cleaning
+hi_encyclopedia_0700	too_short_after_cleaning
+hi_encyclopedia_0725	wrong_script
+hi_encyclopedia_0748	too_short_after_cleaning
+hi_encyclopedia_0793	wiki_markup
+hi_encyclopedia_0809	wiki_markup
+hi_encyclopedia_0829	wiki_markup
+hi_encyclopedia_0837	wrong_script
+hi_encyclopedia_0866	too_short_after_cleaning
+hi_encyclopedia_0872	wrong_script
+hi_encyclopedia_0888	too_short_after_cleaning
+hi_encyclopedia_0910	too_short_after_cleaning
+hi_encyclopedia_0913	few_real_words
+hi_encyclopedia_0934	wrong_script
+hi_encyclopedia_0947	wrong_script
+hi_encyclopedia_0956	wiki_markup
+hi_encyclopedia_0963	wrong_script
+hi_encyclopedia_0969	too_short_after_cleaning
+hi_encyclopedia_0972	too_short_after_cleaning
+चतुरसेन शास्त्री/कहानी खत्म हो गई_राजधर्म	non_fiction_title
+चतुरसेन शास्त्री/देवांगना_आमुख	non_fiction_title
+चतुरसेन शास्त्री/धर्म के नाम पर_1 धर्म क्या है_	non_fiction_title
+चतुरसेन शास्त्री/धर्म के नाम पर_10 धर्म नीति	non_fiction_title
+चतुरसेन शास्त्री/धर्म के नाम पर_2 सदुपयोग और दुरुपयोग	non_fiction_title
+चतुरसेन शास्त्री/धर्म के नाम पर_3 अन्धविश्वास और कुसंस्कार	non_fiction_title
+चतुरसेन शास्त्री/धर्म के नाम पर_4 अत्याचार	non_fiction_title
+चतुरसेन शास्त्री/धर्म के नाम पर_5 हत्या	non_fiction_title
+चतुरसेन शास्त्री/धर्म के नाम पर_6 व्यभिचार	non_fiction_title
+चतुरसेन शास्त्री/धर्म के नाम पर_7 अपराध	non_fiction_title
+चतुरसेन शास्त्री/धर्म के नाम पर_8 कुरीति और रूढ़ियां	non_fiction_title
+चतुरसेन शास्त्री/धर्म के नाम पर_9 पाखण्ड	non_fiction_title
+चतुरसेन शास्त्री/वैशाली की नगरवधू_36. गुप्त पत्र	non_fiction_title
+चतुरसेन शास्त्री/वैशाली की नगरवधू_9. धर्म चक्र-प्रवर्तन	non_fiction_title
+जयशंकर प्रसाद/आँधी_१-आंधी	wiki_markup
+जयशंकर प्रसाद/काव्य और कला तथा अन्य निबन्ध_आरम्भिक पाठ्य काव्य	non_fiction_title
+जयशंकर प्रसाद/काव्य और कला तथा अन्य निबन्ध_काव्य और कला	non_fiction_title
+जयशंकर प्रसाद/काव्य और कला तथा अन्य निबन्ध_नाटकों का आरम्भ	non_fiction_title
+जयशंकर प्रसाद/काव्य और कला तथा अन्य निबन्ध_नाटकों में रस का प्रयोग	non_fiction_title
+जयशंकर प्रसाद/काव्य और कला तथा अन्य निबन्ध_प्राक्कथन	non_fiction_title
+जयशंकर प्रसाद/काव्य और कला तथा अन्य निबन्ध_यथार्थवाद और छायावाद	non_fiction_title
+जयशंकर प्रसाद/काव्य और कला तथा अन्य निबन्ध_रंगमंच	non_fiction_title
+जयशंकर प्रसाद/काव्य और कला तथा अन्य निबन्ध_रस	non_fiction_title
+जयशंकर प्रसाद/काव्य और कला तथा अन्य निबन्ध_रहस्यवाद	non_fiction_title
+देवकीनन्दन खत्री/चन्द्रकांता सन्तति 3_10.6	too_short
+देवकीनन्दन खत्री/चन्द्रकांता सन्तति 3_9.4	too_short
+देवकीनन्दन खत्री/चन्द्रकांता सन्तति २_८.१२	too_short
+देवकीनन्दन खत्री/चन्द्रकांता सन्तति २_८.४	too_short
+देवकीनन्दन खत्री/चन्द्रकान्ता सन्तति 5_20.13	too_short
+देवकीनन्दन खत्री/चन्द्रकान्ता सन्तति 6_22.4	too_short
+देवकीनन्दन खत्री/चन्द्रकान्ता सन्तति 6_24.4	too_short
+प्रेमचंद/गोदान_ भाग 3	wiki_markup
+प्रेमचंद/गोदान_भाग 4	wiki_markup
+प्रेमचंद/गोदान_भाग 6	wiki_markup
+प्रेमचंद/गोदान_भाग 7	wiki_markup
+प्रेमचंद/प्रेमचंद की सर्वश्रेष्ठ कहानियां_⁠प्राक्कथन	non_fiction_title
+बालकृष्ण भट्ट/सौ अजान और एक सुजान_४	too_short
+भारतेन्दु हरिश्चंद्र/भारतेंदु-नाटकावली_भूमिका_१. संस्कृत-नाट्य शास्त्र तथा नाटकों का संक्षिप्त इतिहास	non_fiction_title
+भारतेन्दु हरिश्चंद्र/भारतेंदु-नाटकावली_भूमिका_१०–नीलदेवी	non_fiction_title
+भारतेन्दु हरिश्चंद्र/भारतेंदु-नाटकावली_भूमिका_११–अंधेर नगरी	non_fiction_title
+भारतेन्दु हरिश्चंद्र/भारतेंदु-नाटकावली_भूमिका_१२–सतीप्रताप	non_fiction_title
+भारतेन्दु हरिश्चंद्र/भारतेंदु-नाटकावली_भूमिका_२. हिंदी-नाटक	non_fiction_title
+भारतेन्दु हरिश्चंद्र/भारतेंदु-नाटकावली_भूमिका_३—नाटककार-परिचय	non_fiction_title
+भारतेन्दु हरिश्चंद्र/भारतेंदु-नाटकावली_भूमिका_५–सत्यहरिश्चंद्र	non_fiction_title
+भारतेन्दु हरिश्चंद्र/भारतेंदु-नाटकावली_भूमिका_६–प्रेमजोगिनी	non_fiction_title
+भारतेन्दु हरिश्चंद्र/भारतेंदु-नाटकावली_भूमिका_८–मुद्राराक्षस	non_fiction_title
+भारतेन्दु हरिश्चंद्र/भारतेंदु-नाटकावली_भूमिका_९–भारत दुर्दशा	non_fiction_title
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+देवकीनन्दन खत्री	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap
+प्रेमचंद	author_cap

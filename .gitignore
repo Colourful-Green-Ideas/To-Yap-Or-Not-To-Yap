@@ -17,3 +17,4 @@ wheels/
 bg_*.txt
 *.binary
 kenlm/
+src/corpus_prompts_raw.tsv
