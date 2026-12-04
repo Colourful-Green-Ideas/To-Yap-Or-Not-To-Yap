@@ -1,7 +1,7 @@
 lang,judges,spearman
-en,bloom-mgpt,0.942
-en,bloom-kn,0.491
-en,mgpt-kn,0.492
-hi,bloom-mgpt,0.957
-hi,bloom-kn,0.766
-hi,mgpt-kn,0.861
+en,bloom-mgpt,0.913
+en,bloom-kn,0.448
+en,mgpt-kn,0.535
+hi,bloom-mgpt,0.979
+hi,bloom-kn,0.802
+hi,mgpt-kn,0.853

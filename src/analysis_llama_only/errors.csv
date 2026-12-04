@@ -1,0 +1,13 @@
+,accuracy,n,false_alarm
+lang=en,0.716,1153,0.297
+lang=hi,0.892,1055,0.098
+genre=encyclopedia,0.758,679,0.292
+genre=fiction,0.851,790,0.078
+genre=news,0.783,739,0.222
+model=human,0.802,1200,0.198
+model=llama-base,0.837,836,
+model=llama-it,0.599,172,
+length=shortest,0.773,556,0.253
+length=short,0.792,597,0.219
+length=long,0.79,553,0.182
+length=longest,0.849,502,0.154

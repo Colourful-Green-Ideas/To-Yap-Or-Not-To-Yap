@@ -1,0 +1,41 @@
+loading...
+generated: {'gen_gemma-base_t1.0.jsonl': 1200, 'gen_llama-it_t1.0.jsonl': 314, 'gen_llama-base_t1.0.jsonl': 1200, 'gen_gemma-base_t0.7.jsonl': 210, 'gen_llama-it_t0.7.jsonl': 0, 'gen_llama-base_t0.7.jsonl': 210, 'gen_gemma-it_t1.0.jsonl': 1200, 'gen_gemma-it_t0.7.jsonl': 210}
+0 texts cut short for bloom, left out for bloom: []
+19896 rows, 4299 texts
+
+bits per word, sd and local variance (bloom):
+                 bits_per_word    sd  local_var
+lang model                                     
+en   gemma-base           5.15  4.48      38.82
+     gemma-it             4.85  4.11      35.12
+     human                5.23  4.91      46.70
+     llama-base           5.15  4.57      40.70
+     llama-it             3.92  3.57      25.59
+hi   gemma-base           6.81  6.60      83.93
+     gemma-it             3.51  3.50      23.38
+     human                5.94  5.85      67.11
+     llama-base           6.90  6.20      73.96
+     llama-it             4.28  4.93      44.95
+
+regressions...
+
+classifier...
+3972 texts for the classifier, 2772 machine
+   machine texts   classifier  precision  recall     f1  macro_f1  false_alarm
+0     all models  naive bayes      0.901   0.290  0.438     0.479        0.073
+1     all models     logistic      0.885   0.789  0.834     0.756        0.237
+2     all models       tf-idf      0.857   0.710  0.776     0.691        0.274
+3     gemma-base  naive bayes      0.585   0.173  0.268     0.515        0.075
+4     gemma-base     logistic      0.728   0.813  0.768     0.807        0.185
+5     gemma-base       tf-idf      0.583   0.537  0.559     0.653        0.234
+6       gemma-it  naive bayes      0.745   0.917  0.822     0.816        0.270
+7       gemma-it     logistic      0.977   0.982  0.979     0.981        0.020
+8       gemma-it       tf-idf      0.962   0.988  0.975     0.977        0.033
+9     llama-base  naive bayes      0.564   0.153  0.241     0.486        0.082
+10    llama-base     logistic      0.772   0.821  0.795     0.822        0.169
+11    llama-base       tf-idf      0.611   0.592  0.601     0.666        0.262
+12      llama-it  naive bayes      0.419   0.907  0.574     0.734        0.180
+13      llama-it     logistic      0.549   0.878  0.676     0.806        0.103
+14      llama-it       tf-idf      0.636   0.855  0.730     0.841        0.070
+
+done, everything is in analysis/
