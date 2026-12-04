@@ -1,0 +1,7 @@
+judge,model,temperature,lang,bits_per_word,sd,local_var
+internal-llama-base,human,1.0,en,3.969,4.013,31.483
+internal-llama-base,human,1.0,hi,5.295,5.166,51.907
+internal-llama-base,llama-base,0.7,en,1.974,1.897,6.371
+internal-llama-base,llama-base,0.7,hi,2.516,2.465,10.788
+internal-llama-base,llama-base,1.0,en,4.042,3.616,25.243
+internal-llama-base,llama-base,1.0,hi,5.791,4.907,45.972

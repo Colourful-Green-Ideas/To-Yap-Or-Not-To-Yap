@@ -1,0 +1,13 @@
+lang,genre,source,bits_per_word,sd,local_var,n
+en,encyclopedia,human,3.751,3.913,29.875,10
+en,encyclopedia,t0.7,1.646,1.854,6.025,10
+en,fiction,human,4.559,4.252,36.082,22
+en,fiction,t0.7,2.1,1.906,6.527,22
+en,news,human,3.885,4.025,31.281,15
+en,news,t0.7,2.009,1.911,6.373,15
+hi,encyclopedia,human,5.313,5.475,56.283,15
+hi,encyclopedia,t0.7,2.44,2.657,12.253,15
+hi,fiction,human,6.106,5.457,62.285,7
+hi,fiction,t0.7,2.845,2.353,9.794,7
+hi,news,human,4.543,4.297,36.144,10
+hi,news,t0.7,2.399,2.256,9.286,10

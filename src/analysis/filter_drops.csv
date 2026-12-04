@@ -1,0 +1,12 @@
+model,temperature,reason,count
+llama-base,1.0,too_short,272
+llama-base,0.7,repetitive,82
+llama-base,1.0,wrong_language,61
+llama-base,1.0,copies_prompt,46
+llama-base,0.7,too_short,45
+llama-base,0.7,copies_prompt,28
+llama-base,1.0,repetitive,11
+llama-base,1.0,few_real_words,6
+llama-base,1.0,copies_original,4
+llama-base,0.7,wrong_language,1
+llama-base,1.0,wiki_markup,1

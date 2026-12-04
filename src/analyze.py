@@ -520,4 +520,3 @@ plt.savefig(f"{OUT}/trend.png", dpi=150)
 plt.close()
 
 print(f"\ndone, everything is in {OUT}/")
-
