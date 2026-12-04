@@ -1,0 +1,9 @@
+left out,macro_f1,drop
+judge bloom,0.677,0.121
+judge mgpt,0.709,0.09
+mean surprisal,0.725,0.074
+uid (variance),0.768,0.031
+lexical,0.787,0.011
+distribution shape,0.789,0.009
+position and trend,0.789,0.009
+judge kn,0.791,0.008

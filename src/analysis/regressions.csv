@@ -1,0 +1,286 @@
+rq,judge,feature,term,coef,se,p
+rq1 each model vs human,bloom,bits_per_word,Intercept,-0.4333,0.0366,0.0
+rq1 each model vs human,bloom,bits_per_word,"C(model, Treatment('human'))[T.llama-base]",0.2829,0.0289,0.0
+rq1 each model vs human,bloom,bits_per_word,"C(model, Treatment('human'))[T.llama-it]",-0.8001,0.0558,0.0
+rq1 each model vs human,bloom,bits_per_word,lang[T.hi],0.789,0.0347,0.0
+rq1 each model vs human,bloom,bits_per_word,genre[T.fiction],0.5187,0.0421,0.0
+rq1 each model vs human,bloom,bits_per_word,genre[T.news],-0.5152,0.0426,0.0
+rq2 instruct vs base,bloom,bits_per_word,Intercept,-0.4059,0.0566,0.0
+rq2 instruct vs base,bloom,bits_per_word,"C(tuned, Treatment('base'))[T.it]",-0.9175,0.0688,0.0
+rq2 instruct vs base,bloom,bits_per_word,lang[T.hi],1.1854,0.0536,0.0
+rq2 instruct vs base,bloom,bits_per_word,genre[T.fiction],0.5434,0.0634,0.0
+rq2 instruct vs base,bloom,bits_per_word,genre[T.news],-0.4058,0.0655,0.0
+rq3 ai x language/genre,bloom,bits_per_word,Intercept,-0.2644,0.0426,0.0
+rq3 ai x language/genre,bloom,bits_per_word,lang[T.hi],0.5094,0.0426,0.0
+rq3 ai x language/genre,bloom,bits_per_word,genre[T.fiction],0.5008,0.0522,0.0
+rq3 ai x language/genre,bloom,bits_per_word,genre[T.news],-0.5847,0.0522,0.0
+rq3 ai x language/genre,bloom,bits_per_word,is_ai,-0.3871,0.0577,0.0
+rq3 ai x language/genre,bloom,bits_per_word,is_ai:lang[T.hi],0.8885,0.056,0.0
+rq3 ai x language/genre,bloom,bits_per_word,is_ai:genre[T.fiction],0.0854,0.0691,0.2165
+rq3 ai x language/genre,bloom,bits_per_word,is_ai:genre[T.news],0.1427,0.0707,0.0436
+rq1 each model vs human,bloom,sd,Intercept,-0.1073,0.0383,0.0051
+rq1 each model vs human,bloom,sd,"C(model, Treatment('human'))[T.llama-base]",0.0153,0.0314,0.6263
+rq1 each model vs human,bloom,sd,"C(model, Treatment('human'))[T.llama-it]",-0.8501,0.0602,0.0
+rq1 each model vs human,bloom,sd,lang[T.hi],0.927,0.0362,0.0
+rq1 each model vs human,bloom,sd,genre[T.fiction],-0.1012,0.0439,0.0211
+rq1 each model vs human,bloom,sd,genre[T.news],-0.7076,0.0444,0.0
+rq2 instruct vs base,bloom,sd,Intercept,-0.2901,0.0601,0.0
+rq2 instruct vs base,bloom,sd,"C(tuned, Treatment('base'))[T.it]",-0.7265,0.0725,0.0
+rq2 instruct vs base,bloom,sd,lang[T.hi],1.2303,0.0568,0.0
+rq2 instruct vs base,bloom,sd,genre[T.fiction],-0.0814,0.0674,0.2273
+rq2 instruct vs base,bloom,sd,genre[T.news],-0.6294,0.0698,0.0
+rq3 ai x language/genre,bloom,sd,Intercept,0.0204,0.0448,0.6488
+rq3 ai x language/genre,bloom,sd,lang[T.hi],0.7125,0.0448,0.0
+rq3 ai x language/genre,bloom,sd,genre[T.fiction],-0.1104,0.0549,0.0442
+rq3 ai x language/genre,bloom,sd,genre[T.news],-0.7598,0.0549,0.0
+rq3 ai x language/genre,bloom,sd,is_ai,-0.5033,0.0624,0.0
+rq3 ai x language/genre,bloom,sd,is_ai:lang[T.hi],0.6866,0.0606,0.0
+rq3 ai x language/genre,bloom,sd,is_ai:genre[T.fiction],0.0571,0.0748,0.4449
+rq3 ai x language/genre,bloom,sd,is_ai:genre[T.news],0.1055,0.0764,0.1676
+rq1 each model vs human,bloom,local_var,Intercept,-0.1859,0.0404,0.0
+rq1 each model vs human,bloom,local_var,"C(model, Treatment('human'))[T.llama-base]",0.018,0.0327,0.5825
+rq1 each model vs human,bloom,local_var,"C(model, Treatment('human'))[T.llama-it]",-0.6332,0.0629,0.0
+rq1 each model vs human,bloom,local_var,lang[T.hi],0.8861,0.0383,0.0
+rq1 each model vs human,bloom,local_var,genre[T.fiction],0.0517,0.0464,0.265
+rq1 each model vs human,bloom,local_var,genre[T.news],-0.6309,0.0469,0.0
+rq2 instruct vs base,bloom,local_var,Intercept,-0.3341,0.063,0.0
+rq2 instruct vs base,bloom,local_var,"C(tuned, Treatment('base'))[T.it]",-0.5102,0.0657,0.0
+rq2 instruct vs base,bloom,local_var,lang[T.hi],1.141,0.0597,0.0
+rq2 instruct vs base,bloom,local_var,genre[T.fiction],0.0709,0.0718,0.3231
+rq2 instruct vs base,bloom,local_var,genre[T.news],-0.5807,0.0744,0.0
+rq3 ai x language/genre,bloom,local_var,Intercept,-0.0835,0.0467,0.0738
+rq3 ai x language/genre,bloom,local_var,lang[T.hi],0.711,0.0467,0.0
+rq3 ai x language/genre,bloom,local_var,genre[T.fiction],0.0447,0.0572,0.4349
+rq3 ai x language/genre,bloom,local_var,genre[T.news],-0.6684,0.0572,0.0
+rq3 ai x language/genre,bloom,local_var,is_ai,-0.3854,0.0644,0.0
+rq3 ai x language/genre,bloom,local_var,is_ai:lang[T.hi],0.5489,0.0626,0.0
+rq3 ai x language/genre,bloom,local_var,is_ai:genre[T.fiction],0.0419,0.0772,0.5877
+rq3 ai x language/genre,bloom,local_var,is_ai:genre[T.news],0.0751,0.079,0.3419
+rq1 each model vs human,bloom,sent_var,Intercept,-0.0051,0.0469,0.913
+rq1 each model vs human,bloom,sent_var,"C(model, Treatment('human'))[T.llama-base]",0.1541,0.0443,0.0005
+rq1 each model vs human,bloom,sent_var,"C(model, Treatment('human'))[T.llama-it]",-0.1979,0.0819,0.0157
+rq1 each model vs human,bloom,sent_var,lang[T.hi],0.0713,0.0432,0.0993
+rq1 each model vs human,bloom,sent_var,genre[T.fiction],0.0419,0.0521,0.4214
+rq1 each model vs human,bloom,sent_var,genre[T.news],-0.2593,0.0528,0.0
+rq2 instruct vs base,bloom,sent_var,Intercept,0.2696,0.0956,0.0048
+rq2 instruct vs base,bloom,sent_var,"C(tuned, Treatment('base'))[T.it]",-0.2807,0.0812,0.0005
+rq2 instruct vs base,bloom,sent_var,lang[T.hi],0.118,0.0906,0.1929
+rq2 instruct vs base,bloom,sent_var,genre[T.fiction],-0.1831,0.1102,0.0966
+rq2 instruct vs base,bloom,sent_var,genre[T.news],-0.4422,0.1144,0.0001
+rq3 ai x language/genre,bloom,sent_var,Intercept,-0.0805,0.0569,0.157
+rq3 ai x language/genre,bloom,sent_var,lang[T.hi],0.0397,0.0569,0.486
+rq3 ai x language/genre,bloom,sent_var,genre[T.fiction],0.2069,0.0697,0.003
+rq3 ai x language/genre,bloom,sent_var,genre[T.news],-0.1507,0.0697,0.0306
+rq3 ai x language/genre,bloom,sent_var,is_ai,0.2425,0.0858,0.0047
+rq3 ai x language/genre,bloom,sent_var,is_ai:lang[T.hi],0.1565,0.0838,0.0617
+rq3 ai x language/genre,bloom,sent_var,is_ai:genre[T.fiction],-0.3586,0.1033,0.0005
+rq3 ai x language/genre,bloom,sent_var,is_ai:genre[T.news],-0.2687,0.1051,0.0106
+rq1 each model vs human,bloom,trend,Intercept,0.148,0.048,0.0021
+rq1 each model vs human,bloom,trend,"C(model, Treatment('human'))[T.llama-base]",-0.0757,0.0438,0.0837
+rq1 each model vs human,bloom,trend,"C(model, Treatment('human'))[T.llama-it]",0.0301,0.0819,0.713
+rq1 each model vs human,bloom,trend,lang[T.hi],-0.0863,0.0446,0.053
+rq1 each model vs human,bloom,trend,genre[T.fiction],-0.1979,0.0538,0.0002
+rq1 each model vs human,bloom,trend,genre[T.news],-0.0263,0.0545,0.6289
+rq2 instruct vs base,bloom,trend,Intercept,-0.0272,0.0815,0.7383
+rq2 instruct vs base,bloom,trend,"C(tuned, Treatment('base'))[T.it]",0.1058,0.1008,0.2943
+rq2 instruct vs base,bloom,trend,lang[T.hi],-0.0677,0.0769,0.3784
+rq2 instruct vs base,bloom,trend,genre[T.fiction],-0.1173,0.0909,0.1972
+rq2 instruct vs base,bloom,trend,genre[T.news],0.1482,0.0937,0.1137
+rq3 ai x language/genre,bloom,trend,Intercept,0.2165,0.0574,0.0002
+rq3 ai x language/genre,bloom,trend,lang[T.hi],-0.0996,0.0574,0.0827
+rq3 ai x language/genre,bloom,trend,genre[T.fiction],-0.2513,0.0703,0.0003
+rq3 ai x language/genre,bloom,trend,genre[T.news],-0.1584,0.0703,0.0242
+rq3 ai x language/genre,bloom,trend,is_ai,-0.2122,0.0849,0.0124
+rq3 ai x language/genre,bloom,trend,is_ai:lang[T.hi],0.0043,0.0829,0.9585
+rq3 ai x language/genre,bloom,trend,is_ai:genre[T.fiction],0.1304,0.1022,0.2019
+rq3 ai x language/genre,bloom,trend,is_ai:genre[T.news],0.3104,0.1041,0.0029
+rq1 each model vs human,mgpt,bits_per_word,Intercept,-0.4019,0.036,0.0
+rq1 each model vs human,mgpt,bits_per_word,"C(model, Treatment('human'))[T.llama-base]",-0.0338,0.0277,0.2221
+rq1 each model vs human,mgpt,bits_per_word,"C(model, Treatment('human'))[T.llama-it]",-0.8842,0.0537,0.0
+rq1 each model vs human,mgpt,bits_per_word,lang[T.hi],0.7736,0.0343,0.0
+rq1 each model vs human,mgpt,bits_per_word,genre[T.fiction],0.743,0.0417,0.0
+rq1 each model vs human,mgpt,bits_per_word,genre[T.news],-0.4492,0.0421,0.0
+rq2 instruct vs base,mgpt,bits_per_word,Intercept,-0.5357,0.0557,0.0
+rq2 instruct vs base,mgpt,bits_per_word,"C(tuned, Treatment('base'))[T.it]",-0.7891,0.0682,0.0
+rq2 instruct vs base,mgpt,bits_per_word,lang[T.hi],0.9542,0.0528,0.0
+rq2 instruct vs base,mgpt,bits_per_word,genre[T.fiction],0.6717,0.0623,0.0
+rq2 instruct vs base,mgpt,bits_per_word,genre[T.news],-0.3498,0.0645,0.0
+rq3 ai x language/genre,mgpt,bits_per_word,Intercept,-0.3354,0.0419,0.0
+rq3 ai x language/genre,mgpt,bits_per_word,lang[T.hi],0.6369,0.0419,0.0
+rq3 ai x language/genre,mgpt,bits_per_word,genre[T.fiction],0.8079,0.0513,0.0
+rq3 ai x language/genre,mgpt,bits_per_word,genre[T.news],-0.5084,0.0513,0.0
+rq3 ai x language/genre,mgpt,bits_per_word,is_ai,-0.4099,0.0563,0.0
+rq3 ai x language/genre,mgpt,bits_per_word,is_ai:lang[T.hi],0.5108,0.0546,0.0
+rq3 ai x language/genre,mgpt,bits_per_word,is_ai:genre[T.fiction],-0.1049,0.0674,0.1198
+rq3 ai x language/genre,mgpt,bits_per_word,is_ai:genre[T.news],0.1197,0.069,0.0829
+rq1 each model vs human,mgpt,sd,Intercept,-0.0856,0.0392,0.0287
+rq1 each model vs human,mgpt,sd,"C(model, Treatment('human'))[T.llama-base]",-0.1709,0.0315,0.0
+rq1 each model vs human,mgpt,sd,"C(model, Treatment('human'))[T.llama-it]",-0.863,0.0605,0.0
+rq1 each model vs human,mgpt,sd,lang[T.hi],0.8941,0.0371,0.0
+rq1 each model vs human,mgpt,sd,genre[T.fiction],0.0392,0.045,0.3832
+rq1 each model vs human,mgpt,sd,genre[T.news],-0.6613,0.0455,0.0
+rq2 instruct vs base,mgpt,sd,Intercept,-0.3223,0.0609,0.0
+rq2 instruct vs base,mgpt,sd,"C(tuned, Treatment('base'))[T.it]",-0.6401,0.075,0.0
+rq2 instruct vs base,mgpt,sd,lang[T.hi],1.0242,0.0576,0.0
+rq2 instruct vs base,mgpt,sd,genre[T.fiction],-0.0193,0.0681,0.7766
+rq2 instruct vs base,mgpt,sd,genre[T.news],-0.6126,0.0705,0.0
+rq3 ai x language/genre,mgpt,sd,Intercept,-0.0455,0.0456,0.3185
+rq3 ai x language/genre,mgpt,sd,lang[T.hi],0.7963,0.0456,0.0
+rq3 ai x language/genre,mgpt,sd,genre[T.fiction],0.0946,0.0559,0.0904
+rq3 ai x language/genre,mgpt,sd,genre[T.news],-0.6904,0.0559,0.0
+rq3 ai x language/genre,mgpt,sd,is_ai,-0.4446,0.063,0.0
+rq3 ai x language/genre,mgpt,sd,is_ai:lang[T.hi],0.3832,0.0612,0.0
+rq3 ai x language/genre,mgpt,sd,is_ai:genre[T.fiction],-0.0925,0.0756,0.2211
+rq3 ai x language/genre,mgpt,sd,is_ai:genre[T.news],0.0507,0.0773,0.5117
+rq1 each model vs human,mgpt,local_var,Intercept,-0.1551,0.0412,0.0002
+rq1 each model vs human,mgpt,local_var,"C(model, Treatment('human'))[T.llama-base]",-0.1704,0.0326,0.0
+rq1 each model vs human,mgpt,local_var,"C(model, Treatment('human'))[T.llama-it]",-0.6675,0.0628,0.0
+rq1 each model vs human,mgpt,local_var,lang[T.hi],0.8275,0.0391,0.0
+rq1 each model vs human,mgpt,local_var,genre[T.fiction],0.2095,0.0474,0.0
+rq1 each model vs human,mgpt,local_var,genre[T.news],-0.5864,0.048,0.0
+rq2 instruct vs base,mgpt,local_var,Intercept,-0.3487,0.0611,0.0
+rq2 instruct vs base,mgpt,local_var,"C(tuned, Treatment('base'))[T.it]",-0.4618,0.0745,0.0
+rq2 instruct vs base,mgpt,local_var,lang[T.hi],0.8975,0.0579,0.0
+rq2 instruct vs base,mgpt,local_var,genre[T.fiction],0.1223,0.0685,0.0744
+rq2 instruct vs base,mgpt,local_var,genre[T.news],-0.5428,0.0712,0.0
+rq3 ai x language/genre,mgpt,local_var,Intercept,-0.1449,0.0473,0.0022
+rq3 ai x language/genre,mgpt,local_var,lang[T.hi],0.77,0.0473,0.0
+rq3 ai x language/genre,mgpt,local_var,genre[T.fiction],0.2886,0.058,0.0
+rq3 ai x language/genre,mgpt,local_var,genre[T.news],-0.6098,0.058,0.0
+rq3 ai x language/genre,mgpt,local_var,is_ai,-0.3221,0.0646,0.0
+rq3 ai x language/genre,mgpt,local_var,is_ai:lang[T.hi],0.2478,0.0627,0.0001
+rq3 ai x language/genre,mgpt,local_var,is_ai:genre[T.fiction],-0.1541,0.0774,0.0464
+rq3 ai x language/genre,mgpt,local_var,is_ai:genre[T.news],0.0392,0.0792,0.6204
+rq1 each model vs human,mgpt,sent_var,Intercept,-0.0032,0.047,0.9453
+rq1 each model vs human,mgpt,sent_var,"C(model, Treatment('human'))[T.llama-base]",0.1062,0.0447,0.0174
+rq1 each model vs human,mgpt,sent_var,"C(model, Treatment('human'))[T.llama-it]",-0.1994,0.0824,0.0155
+rq1 each model vs human,mgpt,sent_var,lang[T.hi],0.051,0.0432,0.238
+rq1 each model vs human,mgpt,sent_var,genre[T.fiction],0.0698,0.052,0.1794
+rq1 each model vs human,mgpt,sent_var,genre[T.news],-0.2115,0.0527,0.0001
+rq2 instruct vs base,mgpt,sent_var,Intercept,0.2049,0.0987,0.0378
+rq2 instruct vs base,mgpt,sent_var,"C(tuned, Treatment('base'))[T.it]",-0.2426,0.0688,0.0004
+rq2 instruct vs base,mgpt,sent_var,lang[T.hi],0.0725,0.0937,0.4388
+rq2 instruct vs base,mgpt,sent_var,genre[T.fiction],-0.1099,0.1146,0.3376
+rq2 instruct vs base,mgpt,sent_var,genre[T.news],-0.3525,0.1191,0.0031
+rq3 ai x language/genre,mgpt,sent_var,Intercept,-0.0692,0.0572,0.2261
+rq3 ai x language/genre,mgpt,sent_var,lang[T.hi],0.037,0.0572,0.5178
+rq3 ai x language/genre,mgpt,sent_var,genre[T.fiction],0.2061,0.07,0.0033
+rq3 ai x language/genre,mgpt,sent_var,genre[T.news],-0.1288,0.07,0.066
+rq3 ai x language/genre,mgpt,sent_var,is_ai,0.1804,0.0866,0.0372
+rq3 ai x language/genre,mgpt,sent_var,is_ai:lang[T.hi],0.1061,0.0847,0.2103
+rq3 ai x language/genre,mgpt,sent_var,is_ai:genre[T.fiction],-0.2928,0.1044,0.005
+rq3 ai x language/genre,mgpt,sent_var,is_ai:genre[T.news],-0.2053,0.1061,0.0531
+rq1 each model vs human,mgpt,trend,Intercept,0.1726,0.0477,0.0003
+rq1 each model vs human,mgpt,trend,"C(model, Treatment('human'))[T.llama-base]",-0.1361,0.044,0.002
+rq1 each model vs human,mgpt,trend,"C(model, Treatment('human'))[T.llama-it]",0.001,0.082,0.9901
+rq1 each model vs human,mgpt,trend,lang[T.hi],-0.0174,0.0442,0.6933
+rq1 each model vs human,mgpt,trend,genre[T.fiction],-0.2478,0.0533,0.0
+rq1 each model vs human,mgpt,trend,genre[T.news],-0.0696,0.054,0.1974
+rq2 instruct vs base,mgpt,trend,Intercept,-0.072,0.0781,0.3565
+rq2 instruct vs base,mgpt,trend,"C(tuned, Treatment('base'))[T.it]",0.1366,0.0967,0.1575
+rq2 instruct vs base,mgpt,trend,lang[T.hi],-0.0043,0.0737,0.953
+rq2 instruct vs base,mgpt,trend,genre[T.fiction],-0.146,0.0871,0.0938
+rq2 instruct vs base,mgpt,trend,genre[T.news],0.1151,0.0898,0.2
+rq3 ai x language/genre,mgpt,trend,Intercept,0.2475,0.0572,0.0
+rq3 ai x language/genre,mgpt,trend,lang[T.hi],-0.0274,0.0572,0.6321
+rq3 ai x language/genre,mgpt,trend,genre[T.fiction],-0.3185,0.0701,0.0
+rq3 ai x language/genre,mgpt,trend,genre[T.news],-0.2087,0.0701,0.0029
+rq3 ai x language/genre,mgpt,trend,is_ai,-0.2793,0.0852,0.001
+rq3 ai x language/genre,mgpt,trend,is_ai:lang[T.hi],-0.0109,0.0833,0.8957
+rq3 ai x language/genre,mgpt,trend,is_ai:genre[T.fiction],0.1673,0.1027,0.1032
+rq3 ai x language/genre,mgpt,trend,is_ai:genre[T.news],0.3275,0.1045,0.0017
+rq1 each model vs human,kn,bits_per_word,Intercept,0.8718,0.0383,0.0
+rq1 each model vs human,kn,bits_per_word,"C(model, Treatment('human'))[T.llama-base]",-0.2948,0.0268,0.0
+rq1 each model vs human,kn,bits_per_word,"C(model, Treatment('human'))[T.llama-it]",-0.5495,0.0525,0.0
+rq1 each model vs human,kn,bits_per_word,lang[T.hi],-1.2367,0.0369,0.0
+rq1 each model vs human,kn,bits_per_word,genre[T.fiction],0.1631,0.0448,0.0003
+rq1 each model vs human,kn,bits_per_word,genre[T.news],-0.5408,0.0453,0.0
+rq2 instruct vs base,kn,bits_per_word,Intercept,0.561,0.0482,0.0
+rq2 instruct vs base,kn,bits_per_word,"C(tuned, Treatment('base'))[T.it]",-0.2499,0.0563,0.0
+rq2 instruct vs base,kn,bits_per_word,lang[T.hi],-1.1726,0.0455,0.0
+rq2 instruct vs base,kn,bits_per_word,genre[T.fiction],0.0235,0.0543,0.6645
+rq2 instruct vs base,kn,bits_per_word,genre[T.news],-0.4445,0.0564,0.0
+rq3 ai x language/genre,kn,bits_per_word,Intercept,0.8671,0.0423,0.0
+rq3 ai x language/genre,kn,bits_per_word,lang[T.hi],-1.2772,0.0423,0.0
+rq3 ai x language/genre,kn,bits_per_word,genre[T.fiction],0.2948,0.0518,0.0
+rq3 ai x language/genre,kn,bits_per_word,genre[T.news],-0.5978,0.0518,0.0
+rq3 ai x language/genre,kn,bits_per_word,is_ai,-0.3422,0.0518,0.0
+rq3 ai x language/genre,kn,bits_per_word,is_ai:lang[T.hi],0.1597,0.0501,0.0014
+rq3 ai x language/genre,kn,bits_per_word,is_ai:genre[T.fiction],-0.2838,0.0619,0.0
+rq3 ai x language/genre,kn,bits_per_word,is_ai:genre[T.news],0.1188,0.0635,0.0615
+rq1 each model vs human,kn,sd,Intercept,1.0099,0.0381,0.0
+rq1 each model vs human,kn,sd,"C(model, Treatment('human'))[T.llama-base]",-0.2891,0.0289,0.0
+rq1 each model vs human,kn,sd,"C(model, Treatment('human'))[T.llama-it]",-0.5894,0.0561,0.0
+rq1 each model vs human,kn,sd,lang[T.hi],-1.2305,0.0363,0.0
+rq1 each model vs human,kn,sd,genre[T.fiction],-0.1474,0.0441,0.0008
+rq1 each model vs human,kn,sd,genre[T.news],-0.6332,0.0445,0.0
+rq2 instruct vs base,kn,sd,Intercept,0.7471,0.0522,0.0
+rq2 instruct vs base,kn,sd,"C(tuned, Treatment('base'))[T.it]",-0.3107,0.0605,0.0
+rq2 instruct vs base,kn,sd,lang[T.hi],-1.2013,0.0492,0.0
+rq2 instruct vs base,kn,sd,genre[T.fiction],-0.3068,0.0587,0.0
+rq2 instruct vs base,kn,sd,genre[T.news],-0.5738,0.0609,0.0
+rq3 ai x language/genre,kn,sd,Intercept,0.99,0.0429,0.0
+rq3 ai x language/genre,kn,sd,lang[T.hi],-1.2477,0.0429,0.0
+rq3 ai x language/genre,kn,sd,genre[T.fiction],-0.0112,0.0525,0.8305
+rq3 ai x language/genre,kn,sd,genre[T.news],-0.6837,0.0525,0.0
+rq3 ai x language/genre,kn,sd,is_ai,-0.317,0.0563,0.0
+rq3 ai x language/genre,kn,sd,is_ai:lang[T.hi],0.1144,0.0545,0.0359
+rq3 ai x language/genre,kn,sd,is_ai:genre[T.fiction],-0.287,0.0673,0.0
+rq3 ai x language/genre,kn,sd,is_ai:genre[T.news],0.102,0.069,0.1391
+rq1 each model vs human,kn,local_var,Intercept,0.8535,0.0428,0.0
+rq1 each model vs human,kn,local_var,"C(model, Treatment('human'))[T.llama-base]",-0.2893,0.0313,0.0
+rq1 each model vs human,kn,local_var,"C(model, Treatment('human'))[T.llama-it]",-0.57,0.0611,0.0
+rq1 each model vs human,kn,local_var,lang[T.hi],-1.034,0.041,0.0
+rq1 each model vs human,kn,local_var,genre[T.fiction],-0.0551,0.0498,0.2682
+rq1 each model vs human,kn,local_var,genre[T.news],-0.5437,0.0503,0.0
+rq2 instruct vs base,kn,local_var,Intercept,0.5504,0.0518,0.0
+rq2 instruct vs base,kn,local_var,"C(tuned, Treatment('base'))[T.it]",-0.2696,0.0608,0.0
+rq2 instruct vs base,kn,local_var,lang[T.hi],-0.9609,0.0488,0.0
+rq2 instruct vs base,kn,local_var,genre[T.fiction],-0.1905,0.0581,0.001
+rq2 instruct vs base,kn,local_var,genre[T.news],-0.4753,0.0602,0.0
+rq3 ai x language/genre,kn,local_var,Intercept,0.8552,0.0478,0.0
+rq3 ai x language/genre,kn,local_var,lang[T.hi],-1.0851,0.0478,0.0
+rq3 ai x language/genre,kn,local_var,genre[T.fiction],0.069,0.0586,0.2385
+rq3 ai x language/genre,kn,local_var,genre[T.news],-0.5961,0.0586,0.0
+rq3 ai x language/genre,kn,local_var,is_ai,-0.3588,0.0608,0.0
+rq3 ai x language/genre,kn,local_var,is_ai:lang[T.hi],0.1895,0.0588,0.0013
+rq3 ai x language/genre,kn,local_var,is_ai:genre[T.fiction],-0.265,0.0727,0.0003
+rq3 ai x language/genre,kn,local_var,is_ai:genre[T.news],0.1076,0.0745,0.1486
+rq1 each model vs human,kn,sent_var,Intercept,0.0255,0.047,0.5879
+rq1 each model vs human,kn,sent_var,"C(model, Treatment('human'))[T.llama-base]",0.0139,0.0448,0.7564
+rq1 each model vs human,kn,sent_var,"C(model, Treatment('human'))[T.llama-it]",-0.1713,0.0825,0.0379
+rq1 each model vs human,kn,sent_var,lang[T.hi],-0.1609,0.0432,0.0002
+rq1 each model vs human,kn,sent_var,genre[T.fiction],0.2155,0.052,0.0
+rq1 each model vs human,kn,sent_var,genre[T.news],-0.0526,0.0527,0.318
+rq2 instruct vs base,kn,sent_var,Intercept,0.0471,0.1045,0.6519
+rq2 instruct vs base,kn,sent_var,"C(tuned, Treatment('base'))[T.it]",-0.1353,0.0505,0.0074
+rq2 instruct vs base,kn,sent_var,lang[T.hi],-0.1048,0.0993,0.2912
+rq2 instruct vs base,kn,sent_var,genre[T.fiction],0.1508,0.1222,0.217
+rq2 instruct vs base,kn,sent_var,genre[T.news],-0.0943,0.1271,0.4582
+rq3 ai x language/genre,kn,sent_var,Intercept,0.0206,0.0572,0.7185
+rq3 ai x language/genre,kn,sent_var,lang[T.hi],-0.1995,0.0572,0.0005
+rq3 ai x language/genre,kn,sent_var,genre[T.fiction],0.2683,0.0701,0.0001
+rq3 ai x language/genre,kn,sent_var,genre[T.news],-0.0329,0.0701,0.6383
+rq3 ai x language/genre,kn,sent_var,is_ai,-0.0208,0.0868,0.8105
+rq3 ai x language/genre,kn,sent_var,is_ai:lang[T.hi],0.1299,0.0849,0.1261
+rq3 ai x language/genre,kn,sent_var,is_ai:genre[T.fiction],-0.1098,0.1047,0.2942
+rq3 ai x language/genre,kn,sent_var,is_ai:genre[T.news],-0.053,0.1064,0.6186
+rq1 each model vs human,kn,trend,Intercept,0.1378,0.0478,0.0039
+rq1 each model vs human,kn,trend,"C(model, Treatment('human'))[T.llama-base]",-0.2053,0.044,0.0
+rq1 each model vs human,kn,trend,"C(model, Treatment('human'))[T.llama-it]",-0.2088,0.0823,0.0112
+rq1 each model vs human,kn,trend,lang[T.hi],-0.136,0.0442,0.0021
+rq1 each model vs human,kn,trend,genre[T.fiction],0.008,0.0533,0.8806
+rq1 each model vs human,kn,trend,genre[T.news],0.0568,0.054,0.2927
+rq2 instruct vs base,kn,trend,Intercept,-0.1418,0.0665,0.033
+rq2 instruct vs base,kn,trend,"C(tuned, Treatment('base'))[T.it]",-0.0346,0.0826,0.6752
+rq2 instruct vs base,kn,trend,lang[T.hi],-0.1727,0.0627,0.0059
+rq2 instruct vs base,kn,trend,genre[T.fiction],0.0808,0.0741,0.2759
+rq2 instruct vs base,kn,trend,genre[T.news],0.2561,0.0764,0.0008
+rq3 ai x language/genre,kn,trend,Intercept,0.1885,0.0572,0.001
+rq3 ai x language/genre,kn,trend,lang[T.hi],-0.1108,0.0572,0.0528
+rq3 ai x language/genre,kn,trend,genre[T.fiction],-0.0333,0.0701,0.6351
+rq3 ai x language/genre,kn,trend,genre[T.news],-0.0919,0.0701,0.1897
+rq3 ai x language/genre,kn,trend,is_ai,-0.3364,0.0852,0.0001
+rq3 ai x language/genre,kn,trend,is_ai:lang[T.hi],-0.0554,0.0832,0.5059
+rq3 ai x language/genre,kn,trend,is_ai:genre[T.fiction],0.1126,0.1026,0.2724
+rq3 ai x language/genre,kn,trend,is_ai:genre[T.news],0.3447,0.1045,0.001

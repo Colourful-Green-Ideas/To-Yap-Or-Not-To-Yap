@@ -1,0 +1,10 @@
+machine texts,classifier,precision,recall,f1,macro_f1,false_alarm
+all models,naive bayes,0.713,0.271,0.393,0.557,0.092
+all models,logistic,0.772,0.797,0.784,0.799,0.198
+all models,tf-idf,0.652,0.678,0.665,0.686,0.303
+llama-base,naive bayes,0.564,0.153,0.241,0.486,0.082
+llama-base,logistic,0.772,0.821,0.795,0.822,0.169
+llama-base,tf-idf,0.611,0.592,0.601,0.666,0.262
+llama-it,naive bayes,0.419,0.907,0.574,0.734,0.18
+llama-it,logistic,0.549,0.878,0.676,0.806,0.103
+llama-it,tf-idf,0.636,0.855,0.73,0.841,0.07
