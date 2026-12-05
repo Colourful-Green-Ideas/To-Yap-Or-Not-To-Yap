@@ -164,7 +164,8 @@ corpus = pd.read_csv(CORPUS, sep="\t", dtype=str, keep_default_na=False).set_ind
 )
 for rec in read_jsonl(os.path.join(RESULTS, "scores_human.jsonl")):
     for judge in JUDGES:
-        add("human", 1.0, rec, judge, rec[judge])
+        # the human scoring notebook names these bloom_pairs etc.
+        add("human", 1.0, rec, judge, rec.get(judge) or rec[judge + "_pairs"])
     texts[f"human|1.0|{rec['doc_id']}"] = corpus.loc[rec["doc_id"], "human_cont"]
 
 # machine texts, scored by the external judges
@@ -266,6 +267,15 @@ internal = feats[feats.judge.str.startswith("internal-")]
 internal.groupby(["judge", "model", "temperature", "lang"])[
     ["bits_per_word", "sd", "local_var"]
 ].mean().round(3).to_csv(f"{OUT}/internal_judge.csv")
+
+
+# without machine texts scored by bloom/mgpt/kn, only the tables above are possible
+if not (main.is_ai == 1).any():
+    print("\ninternal judge means:")
+    print(internal.groupby(["judge", "lang", "model", "temperature"])[
+        ["bits_per_word", "sd", "local_var"]].mean().round(3))
+    print("\nno bloom/mgpt/kn scores for machine texts yet: skipping regressions, classifier and plots")
+    sys.exit(0)
 
 
 # ---------------------------------------------------------------- regressions (rq1-3)
