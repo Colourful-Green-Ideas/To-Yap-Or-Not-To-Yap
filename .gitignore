@@ -18,3 +18,7 @@ bg_*.txt
 *.binary
 kenlm/
 src/corpus_prompts_raw.tsv
+src/corpus_prompts_raw.tsv
+src/results/
+.DS_Store
+__pycache__/
